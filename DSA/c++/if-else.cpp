@@ -9,7 +9,7 @@ int main (){
     if (age >= 18) {
         cout << "Adult";
     } else {
-        cout << " Not adult";
+        cout << " Not an adult";
     }
     return 0;
 }
